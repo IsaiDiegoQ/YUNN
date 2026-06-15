@@ -27,14 +27,14 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
     'are',
     'so',
     'Perfect❤️!',
-    'I love u',
+    'amazing',
     'I just dont have',
     'words',
     'for describe u',
     'u are heavenly',
     'OMG',
     'Ou no u are',
-    'my heavenly dream',
+    'like heavenly dream',
     'have a incredible day',
     'love u'
   ];
